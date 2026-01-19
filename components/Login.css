@@ -1,0 +1,18 @@
+/* ✅ SMOOTH PAGE TRANSITION */
+@keyframes smooth-exit {
+  0% { opacity: 1; transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(0.95) translateY(-20px); }
+}
+
+.animate-smooth-exit {
+  animation: smooth-exit 0.5s cubic-bezier(0.25, 0.46, 0.25, 1) forwards !important;
+}
+
+/* YOUR EXISTING ANIMATIONS - UNCHANGED */
+@keyframes product-fly-1 { 0%{transform:translateX(-400px)translateY(-250px)scale(0.2)rotate(-180deg);opacity:0}50%{transform:translateX(0)translateY(-60px)scale(1.2)rotate(0deg);opacity:1}100%{transform:translateX(25px)translateY(0)scale(1)rotate(8deg);opacity:1} }
+@keyframes product-fly-2 { 0%{transform:translateY(-400px)scale(0.1)rotate(360deg);opacity:0}55%{transform:translateY(-40px)scale(1.25)rotate(180deg);opacity:1}100%{transform:translateY(15px)scale(1)rotate(-12deg);opacity:1} }
+@keyframes product-fly-3 { 0%{transform:translateX(400px)translateY(-200px)scale(0.3)rotate(180deg);opacity:0}60%{transform:translateX(0)translateY(-50px)scale(1.15)rotate(0deg);opacity:1}100%{transform:translateX(-25px)translateY(0)scale(1)rotate(-8deg);opacity:1} }
+.animate-product-fly-1 { animation: product-fly-1 4s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+.animate-product-fly-2 { animation: product-fly-2 4s 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+.animate-product-fly-3 { animation: product-fly-3 4s 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards; }
+.animate-progress-1s { animation: progress-1s 3.8s ease-out forwards; }

@@ -1,0 +1,102 @@
+/* 🌈 FULL ANIMATIONS - Your code preserved */
+@keyframes page-enter {
+  from { opacity: 0; transform: translateY(50px) scale(0.9); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes form-slide {
+  0% { transform: translateY(30px) scale(0.95); opacity: 0; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+@keyframes logo-float {
+  0% { transform: translateY(20px) rotate(-10deg) scale(0.8); opacity: 0; }
+  50% { transform: translateY(-5px) rotate(5deg) scale(1.1); opacity: 1; }
+  100% { transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+/* MULTI-COLOR GRADIENT ANIMATIONS */
+@keyframes gradient-1 { 0%,100%{transform:translateX(-40%)translateY(-40%)}50%{transform:translateX(40%)translateY(40%)} }
+@keyframes gradient-2 { 0%,100%{transform:translateY(-60px)rotate(0deg)}50%{transform:translateY(60px)rotate(180deg)} }
+@keyframes gradient-3 { 0%,100%{transform:translateX(60px)skew(0deg)}50%{transform:translateX(-60px)skew(-10deg)} }
+@keyframes gradient-bg-1 { 0%,100%{transform:translateX(-20px)}50%{transform:translateX(20px)} }
+@keyframes gradient-bg-2 { 0%,100%{transform:translateY(-20px)}50%{transform:translateY(20px)} }
+@keyframes shimmer-h { 0%{transform:translateX(-100%)skewX(-15deg)}100%{transform:translateX(130%)skewX(-15deg)} }
+@keyframes shimmer-v { 0%{transform:translateY(-100%)skewY(-15deg)}100%{transform:translateY(130%)skewY(-15deg)} }
+@keyframes shimmer-main { 0%{transform:translateX(-100%)}50%{transform:translateX(100%)}100%{transform:translateX(-100%)} }
+
+@keyframes float-slow { 0%,100%{transform:translateY(0px)rotate(0deg)}50%{transform:translateY(-25px)rotate(180deg)} }
+@keyframes float-medium { 0%,100%{transform:translateY(0px)}50%{transform:translateY(-35px)} }
+@keyframes float-1 { 0%,100%{transform:translateY(0px)scale(1)}33%{transform:translateY(-20px)scale(1.1)}66%{transform:translateY(-10px)scale(0.9)} }
+@keyframes float-2 { 0%,100%{transform:translateY(0px)rotate(0deg)}50%{transform:translateY(-40px)rotate(180deg)} }
+@keyframes float-3 { 0%,100%{transform:translateY(0px)scale(1)}50%{transform:translateY(-30px)scale(1.15)} }
+
+/* 🛒 PRODUCTS → CART ANIMATIONS (5s) */
+@keyframes product-1 {
+  0% { transform: translateX(-200px) translateY(-100px) rotate(-180deg) scale(0.5); opacity: 0; }
+  30% { transform: translateX(0) translateY(0) rotate(0deg) scale(1); opacity: 1; }
+  70% { transform: translateX(120px) translateY(-80px) rotate(360deg) scale(0.8); opacity: 1; }
+  100% { transform: translateX(200px) translateY(-120px) rotate(720deg) scale(0); opacity: 0; }
+}
+
+@keyframes product-2 {
+  0% { transform: translateX(200px) translateY(50px) rotate(180deg) scale(0.3); opacity: 0; }
+  35% { transform: translateX(0) translateY(0) rotate(0deg) scale(1); opacity: 1; }
+  65% { transform: translateX(-100px) translateY(-60px) rotate(-360deg) scale(0.9); opacity: 1; }
+  100% { transform: translateX(-250px) translateY(-150px) rotate(-720deg) scale(0); opacity: 0; }
+}
+
+@keyframes product-3 {
+  0% { transform: translateY(200px) rotate(0deg) scale(0); opacity: 0; }
+  25% { transform: translateY(0) rotate(180deg) scale(1); opacity: 1; }
+  75% { transform: translateX(-80px) translateY(-40px) rotate(540deg) scale(0.85); opacity: 1; }
+  100% { transform: translateX(300px) translateY(-200px) rotate(1080deg) scale(0); opacity: 0; }
+}
+
+@keyframes product-land {
+  0% { transform: translateY(-20px) scale(0.5); opacity: 0; }
+  50% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(-2px) scale(1); }
+}
+
+@keyframes cart-shake {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  25% { transform: translateY(-5px) rotate(2deg); }
+  75% { transform: translateY(-3px) rotate(-1deg); }
+}
+
+@keyframes coin-bounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-6px) scale(1.3); }
+}
+
+@keyframes progress-5s {
+  0% { width: 0%; }
+  100% { width: 100%; }
+}
+
+/* APPLY ANIMATIONS */
+.animate-page-enter { animation: page-enter 1.2s cubic-bezier(0.25,0.46,0.45,0.94) both; }
+.animate-form-slide { animation: form-slide 1s 0.3s ease-out both; }
+.animate-logo-float { animation: logo-float 1.5s ease-out both; }
+.animate-gradient-1 { animation: gradient-1 12s ease infinite; }
+.animate-gradient-2 { animation: gradient-2 15s ease infinite; }
+.animate-gradient-3 { animation: gradient-3 18s ease infinite; }
+.animate-gradient-bg-1 { animation: gradient-bg-1 10s ease infinite; }
+.animate-gradient-bg-2 { animation: gradient-bg-2 13s ease infinite; }
+.animate-shimmer-h { animation: shimmer-h 4s infinite; }
+.animate-shimmer-v { animation: shimmer-v 6s infinite; }
+.animate-shimmer-main { animation: shimmer-main 8s infinite; }
+.animate-float-slow { animation: float-slow 14s ease-in-out infinite; }
+.animate-float-medium { animation: float-medium 18s ease-in-out infinite; }
+.animate-float-1 { animation: float-1 16s ease-in-out infinite; }
+.animate-float-2 { animation: float-2 20s ease-in-out infinite; }
+.animate-float-3 { animation: float-3 12s ease-in-out infinite; }
+.animate-product-1, .animate-product-2, .animate-product-3 { animation-duration: 4s; animation-fill-mode: both; }
+.animate-product-land { animation: product-land 1s 3s ease-out forwards; }
+.animate-cart-shake { animation: cart-shake 1.5s ease-in-out infinite; }
+.animate-coin-bounce { animation: coin-bounce 1.2s infinite; }
+.animate-progress-5s { animation: progress-5s 4.5s ease-out forwards; }
+.btn-glow-pulse:hover { box-shadow: 0 15px 40px rgba(209,157,220,0.7)!important; transform: scale(1.08)!important; }
+.input-glow:focus { box-shadow: 0 0 25px rgba(209,157,220,0.6); border-color: #d19ddc; transform: translateY(-2px); transition: all 0.4s ease; }
+.link-glow:hover * { color: #d19ddc !important; text-shadow: 0 0 15px rgba(209,157,220,0.9); }

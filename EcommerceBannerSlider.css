@@ -1,0 +1,96 @@
+.ecommerce-slider {
+  max-width: 100%;
+  margin: 0 auto;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); /* Light gradient bg */
+}
+
+.banner-slide {
+  outline: none;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.15); /* Subtle light overlay for readability */
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 5%;
+}
+
+.banner-content {
+  max-width: 600px;
+  color: #1e293b; /* Dark text for light theme contrast */
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.banner-content h2 {
+  font-size: 3rem;
+  font-weight: bold;
+  margin: 0 0 1rem;
+  line-height: 1.2;
+}
+
+.banner-content p {
+  font-size: 1.3rem;
+  margin: 0 0 2rem;
+  opacity: 0.9;
+}
+
+.cta-button {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
+}
+
+/* Light theme overrides for Slick */
+.slick-dots li button:before {
+  color: #64748b !important;
+  opacity: 0.5;
+  font-size: 12px;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #3b82f6 !important;
+  opacity: 1;
+}
+
+.slick-prev, .slick-next {
+  z-index: 10;
+}
+
+.slick-prev:before, .slick-next:before {
+  color: #1e293b !important;
+  font-size: 24px;
+}
+
+.slick-prev:hover:before, .slick-next:hover:before {
+  color: #3b82f6 !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .banner-content h2 {
+    font-size: 2rem;
+  }
+  .banner-content p {
+    font-size: 1.1rem;
+  }
+}
